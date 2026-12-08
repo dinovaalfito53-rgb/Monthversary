@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 1st Month Anniversary! ❤️</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Poppins & Nunito -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #FFF1F2;
+      color: #881337;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Animasi Bunga & Hati Melayang */
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .floating-item {
+      position: fixed;
+      bottom: -50px;
+      pointer-events: none;
+      z-index: 50;
+      animation: floatUp 4s linear forwards;
+    }
+
+    /* Animasi Buket Bunga Glow & Float */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .animate-float {
+      animation: gentleFloat 3s ease-in-out infinite;
+    }
+
+    .glow-effect {
+      filter: drop-shadow(0 0 15px rgba(251, 113, 133, 0.6));
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-between pb-12 px-4 select-none">
+
+  <!-- Floating Audio Player -->
+  <div class="fixed top-4 right-4 z-40 bg-white/80 backdrop-blur-md p-3 rounded-full shadow-lg border border-pink-200 flex items-center gap-2">
+    <!-- Ganti URL audio berikut dengan link lagu favorit kalian (format .mp3) -->
+    <audio id="bgMusic" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    <button id="musicToggleBtn" onclick="toggleMusic()" class="w-10 h-10 bg-pink-500 hover:bg-pink-600 text-white rounded-full flex items-center justify-center transition-transform active:scale-90 shadow-md cursor-pointer">
+      <span id="musicIcon">🎵</span>
+    </button>
+    <span class="text-xs font-bold pr-2 text-rose-700 hidden sm:inline">Putar Lagu 💖</span>
+  </div>
+
+  <!-- Main Container -->
+  <main class="w-full max-w-md mx-auto space-y-8 mt-6">
+
+    <!-- Hero Section -->
+    <section class="bg-white/70 backdrop-blur-sm p-6 rounded-3xl shadow-xl border border-rose-100 text-center space-y-4">
+      <span class="inline-block bg-rose-100 text-rose-600 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+        Official 1 Month Together
+      </span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-rose-600 leading-tight">
+        Happy 1st Month Anniversary! ✨
+      </h1>
+      
+      <!-- GIF Karakter Lucu (Bisa diganti URL-nya) -->
+      <div class="flex justify-center my-4">
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3ZydzJzeWZ4czd3eWV3Y2JueDVqd3YybWRmdmluODNpdzh2bWplOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LpmGj1mS33vCj3L4kY/giphy.gif" 
+             alt="Cute Mocha & Milk Bear" 
+             class="w-44 h-44 object-contain drop-shadow-md rounded-2xl">
+      </div>
+
+      <p class="text-rose-800 font-medium text-sm sm:text-base leading-relaxed">
+        Gak kerasa ya udah sebulan kita jalan bareng. Makasih ya udah sabar sama aku, selalu bikin hariku senyam-senyum sendiri, dan udah jadi alasan kenapa sebulan terakhir ini rasanya seru banget! 💕
+      </p>
+    </section>
+
+    <!-- Flower Bouquet Section -->
+    <section class="bg-gradient-to-b from-rose-100 to-pink-50 p-6 rounded-3xl shadow-lg border border-rose-200 text-center relative overflow-hidden">
+      <div class="animate-float glow-effect my-2">
+        <span class="text-7xl sm:text-8xl">💐</span>
+      </div>
+      <h2 class="text-xl font-bold text-rose-700 mt-2">Bunga Digital Buat Kamu</h2>
+      <p class="text-xs sm:text-sm text-rose-600 italic mt-1 px-4">
+        "Bunga asli bisa layu dalam seminggu, tapi bunga digital ini bakal mekar terus selamanya (sama kayak rasa sukaku ke kamu)!"
+      </p>
+    </section>
+
+    <!-- Memory Cards / Polaroid Gallery -->
+    <section class="space-y-4">
+      <h3 class="text-center font-bold text-lg text-rose-700">Momen Manis Sebulan Ini 📸</h3>
+      <div class="grid grid-cols-1 gap-4">
+        
+        <!-- Polaroid Card 1 -->
+        <div class="bg-white p-3 rounded-2xl shadow-md border border-rose-100 transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80" alt="Memory 1" class="w-full h-48 object-cover rounded-xl">
+          <p class="text-center text-xs font-semibold text-rose-600 mt-2">Kencan Pertama ☕</p>
+        </div>
+
+        <!-- Polaroid Card 2 -->
+        <div class="bg-white p-3 rounded-2xl shadow-md border border-rose-100 transform rotate-2 hover:rotate-0 transition-transform duration-300">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80" alt="Memory 2" class="w-full h-48 object-cover rounded-xl">
+          <p class="text-center text-xs font-semibold text-rose-600 mt-2">Tawa Random Kita 😂</p>
+        </div>
+
+        <!-- Polaroid Card 3 -->
+        <div class="bg-white p-3 rounded-2xl shadow-md border border-rose-100 transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80" alt="Memory 3" class="w-full h-48 object-cover rounded-xl">
+          <p class="text-center text-xs font-semibold text-rose-600 mt-2">Banyak Hari Manis Lagi Nanti 🌸</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive Trap Section -->
+    <section id="trapContainer" class="bg-white/80 backdrop-blur-sm p-6 rounded-3xl shadow-xl border border-rose-200 text-center relative min-h-[220px] flex flex-col justify-center items-center">
+      <h2 class="text-lg font-bold text-rose-700 mb-6">Seneng gak sebulan bareng aku? 👀</h2>
+      
+      <div class="flex flex-wrap justify-center items-center gap-4 w-full">
+        <!-- Tombol Seneng Banget -->
+        <button onclick="handleHappyClick()" class="bg-rose-500 hover:bg-rose-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transform active:scale-95 transition-all text-sm sm:text-base z-10 cursor-pointer">
+          Seneng Banget! 💖
+        </button>
+
+        <!-- Tombol Kabur (Enggak) -->
+        <button id="noBtn" class="bg-gray-200 text-gray-600 font-semibold py-3 px-6 rounded-full shadow-md text-sm sm:text-base transition-all duration-150 cursor-pointer">
+          Enggak 😜
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Pop-up Pesan Rahasia -->
+  <div id="secretModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl p-6 max-w-sm w-full text-center space-y-4 shadow-2xl border-2 border-rose-300 transform scale-95 transition-transform">
+      <div class="text-5xl">🎉🥳</div>
+      <h3 class="text-xl font-bold text-rose-600">I Knew It! 🤪</h3>
+      <p class="text-sm text-gray-700 leading-relaxed">
+        Yeay! Pokoknya kamu gak bisa lolos dari aku! Makasih ya udah nemenin 1 bulan ini. Janji ya lanjut ke bulan-bulan berikutnya? Love you! 💌
+      </p>
+      <button onclick="closeModal()" class="w-full bg-rose-500 hover:bg-rose-600 text-white font-bold py-2.5 rounded-full shadow-md transition-colors cursor-pointer">
+        Tutup & Peluk 🤗
+      </button>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // --- 1. Music Player Logic ---
+    const bgMusic = document.getElementById('bgMusic');
+    const musicIcon = document.getElementById('musicIcon');
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        bgMusic.pause();
+        musicIcon.textContent = '🎵';
+      } else {
+        bgMusic.play();
+        musicIcon.textContent = '💖';
+      }
+      isPlaying = !isPlaying;
+    }
+
+    // --- 2. Floating Hearts / Flowers Effect ---
+    function createFloatingItems() {
+      const items = ['🌸', '💖', '✨', '🌹', '💕'];
+      const totalItems = 25;
+
+      for (let i = 0; i < totalItems; i++) {
+        setTimeout(() => {
+          const item = document.createElement('div');
+          item.classList.add('floating-item', 'text-2xl');
+          item.innerText = items[Math.floor(Math.random() * items.length)];
+          item.style.left = Math.random() * 100 + 'vw';
+          item.style.animationDuration = (Math.random() * 2 + 3) + 's';
+          
+          document.body.appendChild(item);
+
+          setTimeout(() => {
+            item.remove();
+          }, 4000);
+        }, i * 150);
+      }
+    }
+
+    // --- 3. Moving Button Script (Tombol Kabur) ---
+    const noBtn = document.getElementById('noBtn');
+    const trapContainer = document.getElementById('trapContainer');
+
+    function moveButton() {
+      const containerRect = trapContainer.getBoundingClientRect();
+      const btnRect = noBtn.getBoundingClientRect();
+
+      const maxX = containerRect.width - btnRect.width - 20;
+      const maxY = containerRect.height - btnRect.height - 20;
+
+      const randomX = Math.max(10, Math.floor(Math.random() * maxX));
+      const randomY = Math.max(10, Math.floor(Math.random() * maxY));
+
+      noBtn.style.position = 'absolute';
+      noBtn.style.left = `${randomX}px`;
+      noBtn.style.top = `${randomY}px`;
+    }
+
+    noBtn.addEventListener('mouseenter', moveButton);
+    noBtn.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      moveButton();
+    });
+
+    // --- 4. Handle Happy Click & Modal ---
+    function handleHappyClick() {
+      createFloatingItems();
+      document.getElementById('secretModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('secretModal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
